@@ -1,5 +1,5 @@
 {
-  "version": "1.0.32",
+  "version": "1.0.33",
   "updated": "2026-12-03",
   "app": "tach-dai-ngang",
   "notes": "P0 review candidate: scoped Undo after explicit clear; fixed GMT+7 date; paired V2 idle capability required. NOT DEPLOYED.",
